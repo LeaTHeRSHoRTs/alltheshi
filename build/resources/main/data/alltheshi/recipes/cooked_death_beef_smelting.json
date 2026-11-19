@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "alltheshi:death_beef"
+  },
+  "result": {
+    "item": "alltheshi:cooked_death_beef"
+  },
+  "experience": 0.1,
+  "cookingtime": 200
+}

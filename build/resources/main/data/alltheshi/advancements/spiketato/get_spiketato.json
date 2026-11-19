@@ -1,0 +1,33 @@
+{
+  "parent": "alltheshi:initial_advancement",
+  "display": {
+    "icon": {
+      "item": "alltheshi:spiketato"
+    },
+    "title": "A little too much iron in the soil",
+    "description": "Acquire a Spiketato",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "get_spiketato": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "alltheshi:spiketato"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "get_spiketato"
+    ]
+  ]
+}

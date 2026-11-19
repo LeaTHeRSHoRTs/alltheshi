@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": {
+    "item": "minecraft:cooked_rabbit"
+  },
+  "result": {
+    "item": "alltheshi:death_rabbit"
+  },
+  "experience": 0.1,
+  "cookingtime": 100
+}

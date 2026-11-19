@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": {
+    "item": "minecraft:cooked_mutton"
+  },
+  "result": {
+    "item": "alltheshi:death_mutton"
+  },
+  "experience": 0.1,
+  "cookingtime": 100
+}

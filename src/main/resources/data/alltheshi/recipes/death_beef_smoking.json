@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": {
+    "item": "minecraft:cooked_beef"
+  },
+  "result": {
+    "item": "alltheshi:death_beef"
+  },
+  "experience": 0.1,
+  "cookingtime": 100
+}

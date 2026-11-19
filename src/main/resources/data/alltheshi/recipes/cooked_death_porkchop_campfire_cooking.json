@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "ingredient": {
+    "item": "alltheshi:death_porkchop"
+  },
+  "result": {
+    "item": "alltheshi:cooked_death_porkchop"
+  },
+  "experience": 0.1,
+  "cookingtime": 600
+}
