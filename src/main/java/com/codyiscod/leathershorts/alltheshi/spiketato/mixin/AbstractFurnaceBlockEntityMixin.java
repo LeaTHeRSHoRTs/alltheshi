@@ -15,7 +15,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 public final class AbstractFurnaceBlockEntityMixin {
     @Inject(
         method = "serverTick",
-        at = @At("TAIL"), remap = false
+        at = @At("TAIL")
     )
     private static void onFurnaceTickEnd(Level level, BlockPos pos, BlockState state, AbstractFurnaceBlockEntity blockEntity, CallbackInfo ci) {
         // 1. Ensure this only executes on the logical server side to prevent ghost explosions
