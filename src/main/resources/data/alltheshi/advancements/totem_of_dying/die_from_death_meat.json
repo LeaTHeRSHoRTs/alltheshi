@@ -4,8 +4,8 @@
     "icon": {
       "item": "alltheshi:cooked_death_beef"
     },
-    "title": "All actions have consequences",
-    "description": "Die after eating a rotten spiketato",
+    "title": "I dont think you should've eaten that",
+    "description": "Die after eating death meat",
     "frame": "challenge",
     "show_toast": true,
     "announce_to_chat": true,

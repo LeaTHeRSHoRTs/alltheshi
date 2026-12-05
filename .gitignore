@@ -31,4 +31,4 @@ replay_pid*
 /.gradle
 
 # Built files
-./build
+/build
