@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "alltheshi:item/cooked_death_rabbit"
-  }
-}
