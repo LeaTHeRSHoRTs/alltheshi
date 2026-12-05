@@ -35,9 +35,8 @@ public final class BleedingEffect extends MobEffect {
         if (!entity.level().isClientSide()) {
             if (!entity.getPersistentData().contains(CHANCE_TAG)) {
                 entity.getPersistentData().putInt(CHANCE_TAG, 0);
+                entity.hurt(DamageUtils.getDamageSource(entity.level(), SpiketatoDamageTypes.BLEEDING), 1.0F);
             }
-
-            entity.hurt(DamageUtils.getDamageSource(entity.level(), SpiketatoDamageTypes.BLEEDING), 1.0F);
         }
         super.addAttributeModifiers(entity, pAttributeMap, pAmplifier);
     }
